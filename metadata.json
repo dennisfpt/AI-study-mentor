@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Mentor - Learning GPS AI",
+  "description": "Personalized learning GPS and AI study mentor platform featuring structured learning roadmaps, interactive problem solving, step-by-step guidance, and real-time study tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

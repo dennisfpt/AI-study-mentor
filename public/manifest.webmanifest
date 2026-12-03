@@ -1,0 +1,25 @@
+{
+  "name": "AI Learning - Study Mentor",
+  "short_name": "AI Learning",
+  "description": "AI Study Mentor, Vision Problem Solver, GPS Roadmap & PDF Textbooks",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#04091A",
+  "theme_color": "#08122E",
+  "icons": [
+    {
+      "src": "/app-icon.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/app-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

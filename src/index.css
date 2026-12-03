@@ -1,0 +1,125 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  body {
+    background-color: #060D24;
+    color: #F8FAFC;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(16, 29, 66, 0.88), rgba(10, 19, 46, 0.92));
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.45);
+  backdrop-filter: blur(12px);
+}
+
+.glass-card input {
+  min-width: 0;
+}
+
+/* Đảm bảo chữ in đậm, tiêu đề và bảng trong kết quả AI luôn sáng rõ trên nền tối */
+.glass-card strong,
+.glass-card b,
+.glass-card h1,
+.glass-card h2,
+.glass-card h3,
+.glass-card h4 {
+  color: #F8FAFC;
+  font-weight: 700;
+}
+
+.glass-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0;
+  font-size: 0.75rem;
+}
+
+.glass-card th {
+  background: rgba(56, 189, 248, 0.16);
+  color: #7DD3FC;
+  font-weight: 700;
+  text-align: left;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.glass-card td {
+  color: #E2E8F0;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.btn-primary-glow {
+  background: linear-gradient(90deg, #1D6BFF 0%, #00A3FF 100%);
+  box-shadow: 0 4px 16px rgba(29, 107, 255, 0.45);
+}
+
+.app-shell {
+  width: 100%;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #08122E, #060D24, #04091B);
+  color: #F8FAFC;
+}
+
+.app-shell--mobile {
+  max-width: 430px;
+  min-height: 100vh;
+}
+
+.app-shell--responsive {
+  max-width: 1280px;
+  min-height: 100vh;
+}
+
+.welcome-grid {
+  position: relative;
+  z-index: 10;
+  margin-top: auto;
+  margin-bottom: auto;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .app-shell {
+    border-radius: 28px;
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.65);
+  }
+  .app-shell--mobile {
+    min-height: 820px;
+  }
+  .app-shell--responsive {
+    min-height: 780px;
+  }
+  .subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
